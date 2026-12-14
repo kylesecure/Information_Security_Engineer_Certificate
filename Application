@@ -1,1 +1,7 @@
 Application Part
+
+
+S/MIME : 보안기능이 추가된 인터넷 전자우편 형식 표준, X.509v3 준수
+- 전자서명 : RSA, SHA-256으로 인증 및 무결성 검증
+- 기밀성 : AES-128 with CBC, RSA등으로 기밀성 
+- 
